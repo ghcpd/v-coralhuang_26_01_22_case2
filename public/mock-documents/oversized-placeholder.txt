@@ -1,0 +1,4 @@
+This mock file name intentionally contains the term 'oversized' so the demo validation flags it as exceeding the configured limit even though its content is small. The goal is to surface the oversized handling UI path deterministically.
+Repeated line 01: data volume placeholder.
+Repeated line 02: data volume placeholder.
+Repeated line 03: data volume placeholder.
