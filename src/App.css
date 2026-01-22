@@ -1,0 +1,181 @@
+/**
+ * App Layout Styles
+ * 
+ * Multi-panel layout architecture:
+ * - Header: Fixed top navigation
+ * - Body: Three-column layout (document list | main content | entity panel)
+ * - Panels are designed for information density and professional use
+ */
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Header */
+.app-header {
+  height: 60px;
+  background: var(--color-bg-secondary);
+  border-bottom: 1px solid var(--color-border);
+  padding: 0 var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.app-title {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.app-title h1 {
+  font-size: 20px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.app-title-icon {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, var(--color-info), var(--color-entity-technology));
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.app-nav {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.nav-button {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-button:hover {
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+}
+
+.nav-button.active {
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+  border-color: var(--color-border);
+}
+
+.app-status {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+/* Body Layout */
+.app-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Sidebars */
+.sidebar {
+  background: var(--color-bg-secondary);
+  border-right: 1px solid var(--color-border);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.sidebar-left {
+  width: 320px;
+  flex-shrink: 0;
+}
+
+.sidebar-right {
+  width: 360px;
+  flex-shrink: 0;
+  border-right: none;
+  border-left: 1px solid var(--color-border);
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  background: var(--color-bg-primary);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Empty State */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: var(--spacing-xl);
+  text-align: center;
+}
+
+.empty-state h3 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.empty-state p {
+  max-width: 400px;
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Search Controls Panel */
+.search-controls-panel {
+  padding: var(--spacing-lg);
+}
+
+.search-controls-panel h3 {
+  font-size: 16px;
+  margin-bottom: var(--spacing-md);
+}
+
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1400px) {
+  .sidebar-left {
+    width: 280px;
+  }
+  
+  .sidebar-right {
+    width: 320px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .sidebar-right {
+    width: 300px;
+  }
+}
