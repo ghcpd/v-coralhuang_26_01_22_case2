@@ -1,0 +1,5 @@
+Log Summary 2025-04-11 09:30 UTC.
+Incident: regional outage reported, duration 14 minutes, impact 1.6% traffic.
+Mitigation by Aurora Systems team, led by Priya Desai.
+Postmortem mentions latency spike to 1800ms conflicting with SLA target 320ms.
+Financial note: revenue loss estimated 2.4% for window.

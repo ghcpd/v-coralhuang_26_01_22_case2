@@ -1,0 +1,5 @@
+Research Note: federated learning experiments.
+Lead scientist: Dr. Evelyn Moore.
+Findings: accuracy improved to 92.3%, recall 88.5% on clinical dataset.
+Contradiction observed between hospital cohort A (profitability gain) and cohort B (loss due to latency).
+Experiment dates: 2025-05-02 and 2025-05-16.

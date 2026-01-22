@@ -1,0 +1,1 @@
+This file intentionally simulates a corrupted ingestion pathway. Processing should fail when name includes the term corrupt.
