@@ -1,0 +1,266 @@
+/**
+ * Entity Panel Styles
+ */
+
+.entity-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--surface-primary);
+  border-left: 1px solid var(--border-color);
+}
+
+.entity-panel.empty {
+  justify-content: center;
+  align-items: center;
+}
+
+.empty-message {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 20px;
+}
+
+/* Header */
+.entity-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.entity-panel-header h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.entity-count {
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--accent-light);
+  color: var(--accent-color);
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+/* Filter */
+.entity-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-muted);
+}
+
+.filter-select {
+  flex: 1;
+  padding: 6px 8px;
+  font-size: 12px;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: var(--accent-color);
+}
+
+/* Entity Groups */
+.entity-groups {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+}
+
+.no-entities {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.no-entities p {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.entity-group {
+  margin-bottom: 12px;
+}
+
+.entity-group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: filter 0.15s ease;
+}
+
+.entity-group-header:hover {
+  filter: brightness(0.97);
+}
+
+.group-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.group-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.group-count {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Entity List */
+.entity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 6px;
+  padding-left: 8px;
+}
+
+.entity-item {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 10px;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  transition: all 0.15s ease;
+}
+
+.entity-item:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-hover);
+}
+
+.entity-item.selected {
+  border-color: var(--accent-color);
+  background: var(--accent-light);
+}
+
+.entity-item-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.entity-value {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  margin-right: 8px;
+}
+
+.entity-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.entity-frequency {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.entity-confidence {
+  font-size: 10px;
+  font-weight: 500;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+
+.entity-confidence.confidence-high {
+  background: var(--success-light);
+  color: var(--success-color);
+}
+
+.entity-confidence.confidence-medium {
+  background: var(--accent-light);
+  color: var(--accent-color);
+}
+
+.entity-confidence.confidence-low {
+  background: var(--warning-light);
+  color: var(--warning-dark);
+}
+
+.entity-confidence.confidence-very_low {
+  background: var(--error-light);
+  color: var(--error-color);
+}
+
+.entity-context {
+  font-size: 10px;
+  color: var(--text-muted);
+  margin: 6px 0 0 0;
+  line-height: 1.4;
+  font-style: italic;
+}
+
+/* Legend */
+.entity-legend {
+  padding: 12px 16px;
+  border-top: 1px solid var(--border-color);
+  background: var(--surface-secondary);
+}
+
+.legend-title {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 8px 0;
+}
+
+.legend-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.legend-color {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+}
+
+.legend-label {
+  font-size: 10px;
+  color: var(--text-secondary);
+}

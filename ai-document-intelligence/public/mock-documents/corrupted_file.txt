@@ -1,0 +1,8 @@
+This file is intentionally corrupted for testing purposes.
+ÿþ□□□□□□□□□□□□□□□□□□□□□□□□
+ERROR: BINARY DATA CORRUPTION DETECTED
+Invalid character sequence at offset 0x0000
+Checksum mismatch: expected 0xA3B7C9D1, found 0x00000000
+File header damaged - unable to determine format
+Recovery failed: insufficient redundancy
+FATAL: Document parsing cannot proceed

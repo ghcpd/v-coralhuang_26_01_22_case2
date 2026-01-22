@@ -1,0 +1,1 @@
+export { DocumentUploadPanel } from './DocumentUploadPanel';
