@@ -1,0 +1,1 @@
+export { InsightDashboard } from './InsightDashboard';

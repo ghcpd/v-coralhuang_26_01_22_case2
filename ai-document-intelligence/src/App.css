@@ -1,0 +1,405 @@
+/**
+ * ============================================================================
+ * AI Document Intelligence Platform - Global Styles
+ * ============================================================================
+ * 
+ * Design System Overview:
+ * 
+ * Color Strategy:
+ * - Neutral base: Professional, analytical appearance
+ * - Semantic colors: Entity highlighting, status indicators
+ * - Confidence-based: Visual weight tied to certainty
+ * 
+ * Layout Philosophy:
+ * - Multi-panel design for dense information display
+ * - Consistent spacing scale (4px base unit)
+ * - Clear visual hierarchy through typography and color
+ * 
+ * Typography:
+ * - System font stack for optimal readability
+ * - Clear size hierarchy (12-18px for body text)
+ * - Monospace for data/code elements
+ */
+
+/* ============================================================================
+   CSS Variables - Design Tokens
+   ============================================================================ */
+
+:root {
+  /* Primary Colors */
+  --accent-color: #3B82F6;
+  --accent-dark: #2563EB;
+  --accent-light: #EFF6FF;
+
+  /* Surface Colors */
+  --surface-primary: #FFFFFF;
+  --surface-secondary: #F9FAFB;
+  --surface-tertiary: #F3F4F6;
+  --surface-hover: #F3F4F6;
+
+  /* Text Colors */
+  --text-primary: #111827;
+  --text-secondary: #4B5563;
+  --text-muted: #9CA3AF;
+
+  /* Border Colors */
+  --border-color: #E5E7EB;
+  --border-hover: #D1D5DB;
+
+  /* Semantic Colors */
+  --success-color: #10B981;
+  --success-light: #D1FAE5;
+  --success-dark: #065F46;
+
+  --warning-color: #F59E0B;
+  --warning-light: #FEF3C7;
+  --warning-dark: #92400E;
+
+  --error-color: #EF4444;
+  --error-light: #FEE2E2;
+
+  --info-color: #6366F1;
+  --info-light: #E0E7FF;
+
+  /* Entity Colors */
+  --entity-person: #3B82F6;
+  --entity-organization: #8B5CF6;
+  --entity-date: #10B981;
+  --entity-metric: #F59E0B;
+  --entity-location: #14B8A6;
+  --entity-concept: #6366F1;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+
+  /* Layout */
+  --header-height: 56px;
+  --sidebar-left-width: 320px;
+  --sidebar-right-width: 280px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.2s ease;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+}
+
+/* Dark mode support (optional enhancement) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-primary: #1F2937;
+    --surface-secondary: #111827;
+    --surface-tertiary: #374151;
+    --surface-hover: #374151;
+
+    --text-primary: #F9FAFB;
+    --text-secondary: #D1D5DB;
+    --text-muted: #6B7280;
+
+    --border-color: #374151;
+    --border-hover: #4B5563;
+
+    --accent-light: #1E3A5F;
+    --success-light: #064E3B;
+    --warning-light: #78350F;
+    --error-light: #7F1D1D;
+    --info-light: #312E81;
+  }
+}
+
+/* ============================================================================
+   Base Styles
+   ============================================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background: var(--surface-secondary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================================================
+   App Container
+   ============================================================================ */
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ============================================================================
+   Header
+   ============================================================================ */
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--header-height);
+  padding: 0 var(--space-5);
+  background: var(--surface-primary);
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.brand-icon {
+  color: var(--accent-color);
+}
+
+.header-brand h1 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+/* Navigation */
+.main-nav {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: none;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-family: inherit;
+}
+
+.nav-btn:hover {
+  background: var(--surface-secondary);
+  color: var(--text-primary);
+}
+
+.nav-btn.active {
+  background: var(--accent-light);
+  color: var(--accent-color);
+}
+
+/* Header Actions */
+.header-actions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.panel-toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.panel-toggle-btn:hover {
+  background: var(--surface-secondary);
+  border-color: var(--border-hover);
+  color: var(--text-primary);
+}
+
+.panel-toggle-btn.active {
+  background: var(--accent-light);
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+/* ============================================================================
+   Main Layout
+   ============================================================================ */
+
+.app-main {
+  display: grid;
+  grid-template-columns: var(--sidebar-left-width) 1fr;
+  flex: 1;
+  overflow: hidden;
+}
+
+.app-main.with-entity-panel {
+  grid-template-columns: var(--sidebar-left-width) 1fr var(--sidebar-right-width);
+}
+
+.sidebar-left,
+.sidebar-right {
+  overflow: hidden;
+}
+
+.sidebar-left {
+  border-right: 1px solid var(--border-color);
+}
+
+.sidebar-right {
+  border-left: 1px solid var(--border-color);
+}
+
+.main-content {
+  overflow: hidden;
+  background: var(--surface-primary);
+}
+
+/* ============================================================================
+   Processing Indicator
+   ============================================================================ */
+
+.processing-indicator {
+  position: fixed;
+  bottom: var(--space-5);
+  right: var(--space-5);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface-primary);
+  border: 1px solid var(--accent-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  font-size: 13px;
+  color: var(--accent-color);
+  z-index: 1000;
+}
+
+.processing-pulse {
+  width: 10px;
+  height: 10px;
+  background: var(--accent-color);
+  border-radius: 50%;
+  animation: pulse-animation 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse-animation {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
+}
+
+/* ============================================================================
+   Responsive Adjustments
+   ============================================================================ */
+
+@media (max-width: 1200px) {
+  :root {
+    --sidebar-left-width: 280px;
+    --sidebar-right-width: 240px;
+  }
+}
+
+@media (max-width: 900px) {
+  .app-main {
+    grid-template-columns: 1fr;
+  }
+  
+  .app-main.with-entity-panel {
+    grid-template-columns: 1fr;
+  }
+  
+  .sidebar-left,
+  .sidebar-right {
+    display: none;
+  }
+}
+
+/* ============================================================================
+   Scrollbar Styles
+   ============================================================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-hover);
+}
+
+/* ============================================================================
+   Utility Classes
+   ============================================================================ */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Animation keyframes */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

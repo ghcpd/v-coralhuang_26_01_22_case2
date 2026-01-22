@@ -1,0 +1,58 @@
+Project Status Report - Confidential Internal Document
+
+Department: Operations Research
+Author: David Miller, Senior Analyst
+Date: January 8, 2026
+Classification: Internal Use Only
+
+PROJECT OVERVIEW
+
+This document contains a status update on Project Phoenix, our initiative to modernize legacy systems across the enterprise. The project involves multiple stakeholders including IT, Finance, HR, and Operations departments.
+
+CURRENT STATUS
+
+The project is currently in Phase 2 of implementation. We have completed the following milestones:
+
+1. Infrastructure Assessment - Completed December 2025
+2. Vendor Selection - Completed November 2025
+3. Pilot Program - In Progress
+
+TEAM MEMBERS
+
+- Project Lead: Sarah Williams
+- Technical Architect: Dr. James Chen
+- Business Analyst: Maria Garcia
+- QA Lead: Robert Johnson
+- Change Manager: Linda Thompson
+
+BUDGET ALLOCATION
+
+Total Budget: $4.5 million
+Spent to Date: $2.1 million
+Remaining: $2.4 million
+
+Phase 1 expenditure was within 3% of projected costs. Phase 2 is currently tracking 8% under budget due to efficiency gains in the pilot program.
+
+TIMELINE
+
+- Phase 1: September 2025 - November 2025 (Complete)
+- Phase 2: December 2025 - March 2026 (In Progress)
+- Phase 3: April 2026 - June 2026 (Planned)
+- Phase 4: July 2026 - September 2026 (Planned)
+
+RISK FACTORS
+
+1. Integration complexity with legacy databases
+2. Training requirements for 450 end users
+3. Data migration timeline concerns
+4. Vendor resource availability
+
+NEXT STEPS
+
+The team will present findings to the Executive Committee on February 15, 2026. Final recommendations will be submitted by March 1, 2026.
+
+For questions, contact: projectphoenix@company.internal
+
+Note: This document triggers the analysis failure scenario for demo purposes.
+The AI analysis service encountered an unexpected condition while processing semantic relationships.
+Error code: ANALYSIS_DEPTH_EXCEEDED

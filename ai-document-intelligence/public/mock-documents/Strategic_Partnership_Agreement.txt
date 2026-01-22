@@ -1,0 +1,169 @@
+STRATEGIC PARTNERSHIP AGREEMENT
+
+Between:
+TechForward Inc. ("Partner A")
+A Delaware corporation with principal offices at 500 Innovation Drive, Austin, Texas
+
+And:
+DataSolutions Group LLC ("Partner B")
+A California limited liability company with principal offices at 1200 Market Street, San Francisco, California
+
+Effective Date: December 1, 2025
+
+RECITALS
+
+WHEREAS, TechForward Inc. is a leading provider of enterprise software solutions specializing in artificial intelligence and machine learning platforms, with annual revenue exceeding $890 million and operations spanning North America, Europe, and Asia-Pacific regions;
+
+WHEREAS, DataSolutions Group LLC is a premier data analytics and business intelligence company serving Fortune 500 clients with innovative data visualization and predictive analytics tools;
+
+WHEREAS, both parties recognize the mutual benefits of combining their respective technologies and market expertise to deliver comprehensive enterprise solutions;
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements contained herein, the parties agree as follows:
+
+ARTICLE 1: PURPOSE AND SCOPE
+
+1.1 Joint Product Development
+The parties agree to jointly develop and market an integrated enterprise intelligence platform combining:
+- TechForward's AI/ML capabilities
+- DataSolutions' visualization and analytics tools
+- Combined cloud infrastructure resources
+
+1.2 Market Coverage
+The partnership will initially target:
+- North American enterprise market (primary focus)
+- European Union markets (secondary expansion)
+- Selected APAC territories (strategic opportunities)
+
+1.3 Revenue Sharing
+Net revenues from joint products shall be distributed as follows:
+- TechForward Inc.: 55%
+- DataSolutions Group LLC: 45%
+
+ARTICLE 2: FINANCIAL COMMITMENTS
+
+2.1 Initial Investment
+Each party commits to the following initial investments:
+- TechForward Inc.: $25 million in R&D resources
+- DataSolutions Group LLC: $18 million in platform development
+- Joint Marketing Fund: $12 million (split equally)
+
+2.2 Milestone Payments
+Upon achievement of key milestones:
+- Platform Beta Launch: $5 million joint investment
+- First 100 Enterprise Customers: $8 million expansion fund
+- $100 million ARR Threshold: $15 million growth investment
+
+2.3 Financial Reporting
+Quarterly financial reports shall be exchanged within 30 days of quarter-end. Annual audited statements shall be provided by March 31 of each year.
+
+ARTICLE 3: GOVERNANCE STRUCTURE
+
+3.1 Joint Steering Committee
+A Joint Steering Committee shall be established comprising:
+- CEO of TechForward Inc. (Dr. Robert Chang)
+- CEO of DataSolutions Group LLC (Jennifer Martinez)
+- Two additional executive representatives from each party
+
+3.2 Decision Making
+Major strategic decisions require unanimous consent of the Steering Committee. Day-to-day operational decisions are delegated to the Partnership Management Team.
+
+3.3 Dispute Resolution
+Any disputes shall first be addressed through good-faith negotiation between the CEOs. Unresolved disputes shall proceed to binding arbitration in Chicago, Illinois under AAA Commercial Arbitration Rules.
+
+ARTICLE 4: INTELLECTUAL PROPERTY
+
+4.1 Pre-Existing IP
+Each party retains full ownership of all intellectual property developed prior to this agreement.
+
+4.2 Joint IP
+Intellectual property developed jointly shall be co-owned with equal rights. Neither party may license joint IP to third parties without written consent.
+
+4.3 Improvements
+Improvements to pre-existing IP remain the property of the original owner. Improvements to joint IP become jointly owned.
+
+ARTICLE 5: TERM AND TERMINATION
+
+5.1 Initial Term
+This agreement shall remain in effect for five (5) years from the Effective Date, unless terminated earlier per the provisions herein.
+
+5.2 Renewal
+The agreement may be renewed for successive two (2) year terms upon mutual written agreement executed at least 90 days prior to expiration.
+
+5.3 Termination for Cause
+Either party may terminate upon 60 days written notice if the other party:
+- Materially breaches any provision and fails to cure within 30 days
+- Becomes insolvent or files for bankruptcy
+- Experiences a change of control without consent
+
+ARTICLE 6: CONFIDENTIALITY
+
+6.1 Confidential Information
+All business, technical, and financial information exchanged shall be treated as confidential for a period of five (5) years following disclosure.
+
+6.2 Permitted Disclosures
+Confidential information may be disclosed to:
+- Employees with need-to-know
+- Professional advisors under confidentiality obligations
+- As required by law or court order
+
+ARTICLE 7: REPRESENTATIONS AND WARRANTIES
+
+7.1 TechForward Inc. represents and warrants that:
+- It has full authority to enter this agreement
+- Its AI/ML technology is free of third-party encumbrances
+- It maintains appropriate data security certifications (SOC 2, ISO 27001)
+
+7.2 DataSolutions Group LLC represents and warrants that:
+- It has full authority to enter this agreement
+- Its analytics platform complies with applicable data protection laws
+- It maintains enterprise-grade service level agreements
+
+ARTICLE 8: INDEMNIFICATION
+
+8.1 Mutual Indemnification
+Each party agrees to indemnify and hold harmless the other party from claims arising from:
+- Breach of this agreement
+- Negligent or wrongful acts
+- Violation of third-party intellectual property rights
+
+ARTICLE 9: MISCELLANEOUS
+
+9.1 Governing Law
+This agreement shall be governed by the laws of the State of Delaware, without regard to conflicts of law principles.
+
+9.2 Entire Agreement
+This document constitutes the entire agreement between the parties and supersedes all prior negotiations and agreements.
+
+9.3 Amendment
+Amendments to this agreement must be in writing and signed by authorized representatives of both parties.
+
+9.4 Assignment
+Neither party may assign this agreement without prior written consent, except in connection with a merger or sale of substantially all assets.
+
+IN WITNESS WHEREOF, the parties have executed this agreement as of the Effective Date.
+
+TECHFORWARD INC.
+
+By: _______________________
+Dr. Robert Chang, Chief Executive Officer
+Date: December 1, 2025
+
+DATASOLUTIONS GROUP LLC
+
+By: _______________________
+Jennifer Martinez, Chief Executive Officer
+Date: December 1, 2025
+
+WITNESSED BY:
+
+_______________________
+Legal Counsel: Patterson & Associates LLP
+Attorney: David Kim, Partner
+
+_______________________
+Legal Counsel: Sterling Law Group
+Attorney: Lisa Thompson, Partner
+
+Document ID: SPA-2025-1201-001
+Version: Final
+Classification: Confidential - Parties Only
