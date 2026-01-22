@@ -1,0 +1,19 @@
+INVALID FILE FORMAT - CORRUPTED DATA
+
+��������������������������������������������
+ERROR: UNABLE TO PARSE DOCUMENT STRUCTURE
+��������������������������������������������
+
+This file appears to be corrupted or uses an unsupported encoding.
+Binary data detected at offset 0x0000.
+
+File metadata suggests this was originally a PDF document,
+but the header signature is missing or malformed.
+
+Expected: %PDF-1.4
+Found: ������
+
+Attempted recovery operations failed.
+Please obtain a clean copy of this document.
+
+[END OF READABLE CONTENT]
